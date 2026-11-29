@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <h1>🎓 Academic AI</h1>
+            <p>Your personal AI study assistant</p>
+        </header>
+
+        <main class="chat-container">
+
+            <!-- Chat messages -->
+            <div id="chat-box" class="chat-box">
+
+                <div class="message bot-message">
+                    Hello! 👋 I'm your Academic AI assistant.
+                    Attach a PDF and ask questions from your study materials.
+                </div>
+
+            </div>
+
+            <!-- PDF preview -->
+            <div id="file-preview" class="file-preview"></div>
+
+            <!-- Chat input -->
+            <form id="chat-form" class="chat-form">
+
+                <!-- Attachment button -->
+                <label
+                    for="file-input"
+                    class="attach-button"
+                    title="Attach PDF"
+                >
+                    📎
+                </label>
+
+                <!-- Hidden PDF selector -->
+                <input
+                    type="file"
+                    id="file-input"
+                    accept=".pdf,application/pdf"
+                    hidden
+                >
+
+                <!-- Question input -->
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask a question or attach a PDF..."
+                    autocomplete="off"
+                    required
+                >
+
+                <!-- Send -->
+                <button type="submit" id="send-button">
+                    Send
+                </button>
+
+            </form>
+
+        </main>
+
+        <footer>
+            Upload a PDF and ask questions based on your study materials.
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
